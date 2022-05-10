@@ -9,5 +9,5 @@
 
 ## Optimizer
 1. To open the optimizer settings, click "SETTINGS"->"OPTIMIZER SETTINGS". This gives you the choice to select the cost function that will be used and the parameter values for evaluating that cost. See Best Practices for specific implementation details.
-2. To run the optimizer, use any of the buttons along the left hand side of the screen (Optimize, Optimizer All, Optimize Each, Optimize From). See Optimizer Details for how each of these buttons operates.
+2. To run the optimizer, use any of the buttons along the left hand side of the screen (Optimize, Optimizer All, Optimize Each, Optimize From). See [[Optimizer Details|Optimizer Details]] for how each of these buttons operates.
 
