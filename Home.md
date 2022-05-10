@@ -4,6 +4,4 @@ Welcome to the Joint-Track-Machine-Learning wiki!
 
 ## [[Best Practices|Best Practices]]
 
-## [[Optimizer|]]
-
-## [[|]]
+## [[Optimizer Details|Optimizer Details]]
