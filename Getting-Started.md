@@ -1,5 +1,5 @@
 ## Loading Data
-1. Load the calibration file (`.jts` or `.jtak`). These are in the form of the original JointTrack calibration files. 
+1. Load the calibration file (`.txt`). These are in the form of the original JointTrack calibration files. 
 2. Load fluoroscopic images (`.tif`). Select every image for which you are trying to perform kinematic analysis.
 3. Load 3D implant models (`.stl`). These should correspond to each of the models in the image you are analyzing.
 
